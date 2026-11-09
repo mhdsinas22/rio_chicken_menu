@@ -471,8 +471,43 @@
       "popupDescriptionAr": "قطع دجاج ذهبية ومقرمشة ملفوفة بخبز التورتيلا المحمص مع الخس الطازج والفلفل الحلو الملون والصوص الكريمي المميز، تقدم مع البطاطس المقلية الذهبية المقرمشة وبيبسي بارد.",
       "image": "assets/images/items/Crispy Chicken Tortilla Wrap Meal.webp"
     },
+
     {
       "id": "item-29",
+      "name": "Chicken Tikka Sandwich",
+      "nameAr": "ساندويتش دجاج تكا",
+      "price": 12,
+      "category": "Sandwiches",
+      "quantity": "",
+      "quantityAr": "",
+      "emoji": "🥪",
+      "description": "",
+      "descriptionAr": "",
+      "popupDescription": "Juicy spicy chicken tikka pieces wrapped in soft toasted tortilla bread with creamy sauce and fresh coriander.",
+      "popupDescriptionAr": "قطع دجاج تكا متبلة وحارة ملفوفة بخبز التورتيلا الطري المحمص مع الصوص الكريمي والكزبرة الطازجة.",
+      "image": "assets/images/items/Spicy Chicken Shawarma Wrap.png"
+    },
+    {
+      "id": "item-30",
+      "name": "Arabic Rio",
+      "nameAr": "ريو عربي",
+      "price": null,
+      "category": "Sandwiches",
+      "quantity": "12 / 22",
+      "quantityAr": "12 / 22",
+      "emoji": "🥪",
+      "options": [
+        { "id": "small", "label": "Small (12 SAR)", "labelAr": "صغير (12 SAR)", "price": 12 },
+        { "id": "large", "label": "Large (22 SAR)", "labelAr": "كبير (22 SAR)", "price": 22 }
+      ],
+      "description": "Choose your size: Small (12 SAR) / Large (22 SAR)",
+      "descriptionAr": "اختر الحجم: صغير (12 ريال) / كبير (22 ريال)",
+      "popupDescription": "Delicious Arabic-style chicken wraps filled with seasoned chicken, fresh vegetables, and creamy sauce, served with golden crispy fries.",
+      "popupDescriptionAr": "لفائف دجاج عربية لذيذة محشوة بالدجاج المتبل والخضار الطازجة والصوص الكريمي، تقدم مع البطاطس المقلية الذهبية والمقرمشة.",
+      "image": "assets/images/items/Grilled Chicken Wraps with Golden Fries.png"
+    },
+    {
+      "id": "item-31",
       "name": "Club Sandwich",
       "nameAr": "كلوب ساندوتش",
       "price": 15,
@@ -487,7 +522,7 @@
       "image": "assets/images/items/Classic Club Sandwich Platter.webp"
     },
     {
-      "id": "item-30",
+      "id": "item-32",
       "name": "Chicken Fries",
       "nameAr": "بطاطس بالدجاج",
       "price": 15,
@@ -502,7 +537,7 @@
       "image": "assets/images/items/Crispy Chicken Fries Bowl.webp"
     },
     {
-      "id": "item-31",
+      "id": "item-33",
       "name": "French Fries",
       "nameAr": "بطاطس مقلية",
       "price": null,
@@ -523,7 +558,7 @@
     },
 
     {
-      "id": "item-32",
+      "id": "item-34",
       "name": "Chicken Burger",
       "nameAr": "برجر دجاج",
       "price": 7,
@@ -538,7 +573,7 @@
       "image": "assets/images/items/Hyper-Realistic Chicken Burger on Yellow.webp"
     },
     {
-      "id": "item-33",
+      "id": "item-35",
       "name": "Chicken Burger Meal",
       "nameAr": "وجبة برجر الدجاج",
       "price": 16,
@@ -553,7 +588,7 @@
       "image": "assets/images/items/Crispy Chicken Burger Feast.webp"
     },
     {
-      "id": "item-34",
+      "id": "item-36",
       "name": "Beef Burger",
       "nameAr": "برجر لحم",
       "price": 7,
@@ -568,7 +603,7 @@
       "image": "assets/images/items/Sesame Burger on Yellow Background.webp"
     },
     {
-      "id": "item-35",
+      "id": "item-37",
       "name": "Beef Burger Meal",
       "nameAr": "وجبة برجر اللحم",
       "price": 16,
@@ -583,7 +618,7 @@
       "image": "assets/images/items/Juicy Double Beef Burger Meal.webp"
     },
     {
-      "id": "item-36",
+      "id": "item-38",
       "name": "Zinger Burger",
       "nameAr": "برجر زنجر",
       "price": 8,
@@ -598,7 +633,7 @@
       "image": "assets/images/items/Golden Crispy Chicken Burger.webp"
     },
     {
-      "id": "item-37",
+      "id": "item-39",
       "name": "Zinger Burger Meal",
       "nameAr": "وجبة برجر زنجر",
       "price": 16,
@@ -613,7 +648,7 @@
       "image": "assets/images/items/Crispy Chicken Zinger Combo.webp"
     },
     {
-      "id": "item-38",
+      "id": "item-40",
       "name": "Chicken Burger Double",
       "nameAr": "برجر دجاج دبل",
       "price": 10,
@@ -628,7 +663,7 @@
       "image": "assets/images/items/Hyper-Realistic Double Chicken Burger.webp"
     },
     {
-      "id": "item-39",
+      "id": "item-41",
       "name": "Chicken Burger Double Meal",
       "nameAr": "وجبة برجر الدجاج المزدوج",
       "price": 20,
@@ -643,7 +678,7 @@
       "image": "assets/images/items/Double Chicken Burger Combo on Yellow.webp"
     },
     {
-      "id": "item-40",
+      "id": "item-42",
       "name": "Beef Burger Double ",
       "nameAr": "برجر لحم دبل",
       "price": 10,
@@ -658,7 +693,7 @@
       "image": "assets/images/items/Gourmet Double Cheeseburger Close-Up.webp"
     },
     {
-      "id": "item-41",
+      "id": "item-43",
       "name": "Beef Burger Double Meal",
       "nameAr": "وجبة برجر اللحم المزدوج",
       "price": 20,
@@ -674,7 +709,7 @@
     },
 
     {
-      "id": "item-42",
+      "id": "item-44",
       "name": "Fish Burger",
       "nameAr": "برجر سمك",
       "price": 10,
@@ -689,7 +724,7 @@
       "image": "assets/images/items/Crispy Breaded Sandwich on Yellow.webp"
     },
     {
-      "id": "item-43",
+      "id": "item-45",
       "name": "Fish Burger Meal",
       "nameAr": "وجبة برجر السمك",
       "price": 17,
@@ -704,7 +739,7 @@
       "image": "assets/images/items/Crispy Fish Burger Meal with Fries and Soda.webp"
     },
     {
-      "id": "item-44",
+      "id": "item-46",
       "name": "Kids Meal",
       "nameAr": "وجبة أطفال",
       "price": 15,
@@ -719,7 +754,7 @@
       "image": "assets/images/items/Colourful Kids Meal with Mango Juice and Nuggets.webp"
     },
     {
-      "id": "item-45",
+      "id": "item-47",
       "name": "Coleslaw",
       "nameAr": "كول سلو",
       "price": 5,
@@ -734,7 +769,7 @@
       "image": "assets/images/items/Creamy Coleslaw in a White Bowl.webp"
     },
     {
-      "id": "item-46",
+      "id": "item-48",
       "name": "Hummus",
       "nameAr": "حمص",
       "price": 6,
@@ -749,7 +784,7 @@
       "image": "assets/images/items/Creamy Hummus with Chickpeas and Parsley.webp"
     },
     {
-      "id": "item-47",
+      "id": "item-49",
       "name": "Garlic Sauce",
       "nameAr": "صوص ثوم",
       "price": 1,
@@ -764,7 +799,7 @@
       "image": "assets/images/items/Creamy Garlic Dip in Black Ramekin.webp"
     },
     {
-      "id": "item-48",
+      "id": "item-50",
       "name": "Garlic Spicy Sauce",
       "nameAr": "صوص ثوم حراق",
       "price": 1,
@@ -779,7 +814,7 @@
       "image": "assets/images/items/Creamy Orange Garlic-Spice Sauce.webp"
     },
     {
-      "id": "item-49",
+      "id": "item-51",
       "name": "Cocktail Sauce",
       "nameAr": "صوص كوكتيل",
       "price": 1,
@@ -794,7 +829,7 @@
       "image": "assets/images/items/Glossy Orange Sauce Cup.webp"
     },
     {
-      "id": "item-50",
+      "id": "item-52",
       "name": "Ketchup",
       "nameAr": "كاتشب",
       "price": 1,
@@ -809,7 +844,7 @@
       "image": "assets/images/items/Glossy Ketchup Spiral in White Bowl.webp"
     },
     {
-      "id": "item-51",
+      "id": "item-53",
       "name": "BBQ Sauce",
       "nameAr": "صوص باربكيو",
       "price": 1,
