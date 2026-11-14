@@ -54,7 +54,7 @@
     {
       "id": "item-01",
       "name": "Broast Chicken Normal",
-      "nameAr": "دجاج بروست عادي",
+      "nameAr": "بروست دجاج عادي",
       "price": 18,
       "category": "Chicken",
       "quantity": "4 pcs",
@@ -69,7 +69,7 @@
     {
       "id": "item-02",
       "name": "Broast Chicken Spicy",
-      "nameAr": "دجاج بروست حراق",
+      "nameAr": "بروست دجاج حراق",
       "price": 18,
       "category": "Chicken",
       "quantity": "4 pcs",
@@ -84,7 +84,7 @@
     {
       "id": "item-03",
       "name": "Broast Chicken (16 pcs)",
-      "nameAr": "دجاج بروست عائلي (16 قطعة)",
+      "nameAr": "بروست دجاج (16 قطعة)",
       "price": 70,
       "category": "Chicken",
       "quantity": "16 pcs",
@@ -99,7 +99,7 @@
     {
       "id": "item-04",
       "name": "Broast Chicken (12 pcs)",
-      "nameAr": "دجاج بروست عائلي (12 قطعة)",
+      "nameAr": "بروست دجاج (12 قطعة)",
       "price": 53,
       "category": "Chicken",
       "quantity": "12 pcs",
@@ -114,7 +114,7 @@
     {
       "id": "item-05",
       "name": "Chicken Nuggets Normal",
-      "nameAr": "ناجتس دجاج عادي",
+      "nameAr": "مسحب دجاج عادي",
       "price": 18,
       "category": "Chicken",
       "quantity": "8 pcs",
@@ -129,7 +129,7 @@
     {
       "id": "item-06",
       "name": "Chicken Nuggets Spicy",
-      "nameAr": "ناجتس دجاج حراق",
+      "nameAr": "مسحب دجاج حراق",
       "price": 18,
       "category": "Chicken",
       "quantity": "8 pcs",
@@ -144,7 +144,7 @@
     {
       "id": "item-07",
       "name": "Cheese Sticks",
-      "nameAr": "أصابع الجبن",
+      "nameAr": "أصابع جبنة",
       "price": 18,
       "category": "Sides",
       "quantity": "8 pcs",
@@ -174,7 +174,7 @@
     {
       "id": "item-09",
       "name": "Fish Fillet Spicy",
-      "nameAr": "فيليه سمك حراق",
+      "nameAr": "	فيليه سمك حراق",
       "price": 20,
       "category": "Chicken",
       "quantity": "8 pcs",
@@ -189,7 +189,7 @@
     {
       "id": "item-10",
       "name": "Zinger Regular (4 pcs)",
-      "nameAr": "زنجر عادي (4 قطع)",
+      "nameAr": "	زنجر عادي (4 قطع)",
       "price": 23,
       "category": "Chicken",
       "quantity": "4 pcs",
@@ -219,7 +219,7 @@
     {
       "id": "item-12",
       "name": "Shrimp",
-      "nameAr": "جمبري مقرمش",
+      "nameAr": "جمبري",
       "price": 20,
       "category": "Chicken",
       "quantity": "10 pcs",
@@ -249,7 +249,7 @@
     {
       "id": "item-14",
       "name": "Strips Regular (4 pcs)",
-      "nameAr": "ستربس دجاج عادي (4 قطع)",
+      "nameAr": "	ستربس عادي (4 قطع)",
       "price": 12,
       "category": "Chicken",
       "quantity": "4 pcs",
@@ -264,7 +264,7 @@
     {
       "id": "item-15",
       "name": "Strips Spicy (4 pcs)",
-      "nameAr": "ستربس دجاج حراق (4 قطع)",
+      "nameAr": "ستربس حراق (4 قطع)",
       "price": 12,
       "category": "Chicken",
       "quantity": "4 pcs",
@@ -279,7 +279,7 @@
     {
       "id": "item-16",
       "name": "Strips Regular (6 pcs)",
-      "nameAr": "ستربس دجاج عادي (6 قطع)",
+      "nameAr": "	ستربس عادي (6 قطع)",
       "price": 17,
       "category": "Chicken",
       "quantity": "6 pcs",
@@ -294,7 +294,7 @@
     {
       "id": "item-17",
       "name": "Strips Spicy (6 pcs)",
-      "nameAr": "ستربس دجاج حراق (6 قطع)",
+      "nameAr": "	ستربس حراق (6 قطع)",
       "price": 17,
       "category": "Chicken",
       "quantity": "6 pcs",
@@ -309,7 +309,7 @@
     {
       "id": "item-18",
       "name": "Zinger Sandwich",
-      "nameAr": "ساندوتش زنجر",
+      "nameAr": "سندوتش زنجر",
       "price": 10,
       "category": "Sandwiches",
       "quantity": "",
@@ -354,7 +354,7 @@
     {
       "id": "item-21",
       "name": "Chicken Sandwich",
-      "nameAr": "ساندوتش دجاج",
+      "nameAr": "سندوتش دجاج",
       "price": 10,
       "category": "Sandwiches",
       "quantity": "",
@@ -384,7 +384,7 @@
     {
       "id": "item-23",
       "name": "Fish Sandwich",
-      "nameAr": "ساندوتش سمك",
+      "nameAr": "سندوتش سمك",
       "price": 10,
       "category": "Sandwiches",
       "quantity": "",
@@ -414,7 +414,7 @@
     {
       "id": "item-25",
       "name": "Shrimp Sandwich",
-      "nameAr": "ساندوتش جمبري",
+      "nameAr": "سندوتش جمبري",
       "price": 10,
       "category": "Sandwiches",
       "quantity": "",
@@ -509,7 +509,7 @@
     {
       "id": "item-31",
       "name": "Club Sandwich",
-      "nameAr": "كلوب ساندوتش",
+      "nameAr": "سندوتش كلوب",
       "price": 15,
       "category": "Sandwiches",
       "quantity": "",
@@ -524,7 +524,7 @@
     {
       "id": "item-32",
       "name": "Chicken Fries",
-      "nameAr": "بطاطس بالدجاج",
+      "nameAr": "تشيكن فرايز",
       "price": 15,
       "category": "Sides",
       "quantity": "",
@@ -756,7 +756,7 @@
     {
       "id": "item-47",
       "name": "Coleslaw",
-      "nameAr": "كول سلو",
+      "nameAr": "سلطة ملفوف",
       "price": 5,
       "category": "Sauces",
       "quantity": "",
@@ -786,7 +786,7 @@
     {
       "id": "item-49",
       "name": "Garlic Sauce",
-      "nameAr": "صوص ثوم",
+      "nameAr": "ثوم",
       "price": 1,
       "category": "Sauces",
       "quantity": "",
@@ -800,8 +800,8 @@
     },
     {
       "id": "item-50",
-      "name": "Garlic Spicy Sauce",
-      "nameAr": "صوص ثوم حراق",
+      "name": "Garlic Spicy",
+      "nameAr": "ثومية حارة",
       "price": 1,
       "category": "Sauces",
       "quantity": "",
@@ -815,8 +815,8 @@
     },
     {
       "id": "item-51",
-      "name": "Cocktail Sauce",
-      "nameAr": "صوص كوكتيل",
+      "name": "Cocktail",
+      "nameAr": "كوكتيل",
       "price": 1,
       "category": "Sauces",
       "quantity": "",
@@ -845,8 +845,8 @@
     },
     {
       "id": "item-53",
-      "name": "BBQ Sauce",
-      "nameAr": "صوص باربكيو",
+      "name": "BBQ",
+      "nameAr": "باربيكيو",
       "price": 1,
       "category": "Sauces",
       "quantity": "",

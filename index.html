@@ -14,7 +14,7 @@
   <link rel="preload" as="image" href="assets/images/menu/original-menu-banner-1000.webp" type="image/webp" media="(min-width: 641px)" fetchpriority="high" />
 
   <!-- Production Bundled Stylesheet -->
-  <link rel="stylesheet" href="assets/css/app.min.css" />
+  <link rel="stylesheet" href="assets/css/app.min.css?v=1.0.0-1794661832581-f3bba002-dff740" />
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to menu / تخطي إلى القائمة</a>
@@ -327,19 +327,7 @@
     </div>
   </div>
 
-  <!-- Clean Architecture Application Scripts -->
-  <script defer src="src/domain/entities/MenuItem.js"></script>
-  <script defer src="src/domain/services/CurrencyFormatter.js"></script>
-  <script defer src="src/domain/services/I18nService.js"></script>
-  <script defer src="src/domain/services/CartService.js"></script>
-  <script defer src="src/domain/services/WhatsAppOrderService.js"></script>
-  <script defer src="src/data/datasource/menuData.js"></script>
-  <script defer src="src/data/repositories/MenuRepository.js"></script>
-  <script defer src="src/application/usecases/FilterMenuItemsUseCase.js"></script>
-  <script defer src="src/presentation/components/ProductCard.js"></script>
-  <script defer src="src/presentation/controllers/MenuController.js"></script>
-  <script defer src="src/presentation/controllers/ModalController.js"></script>
-  <script defer src="src/presentation/controllers/OrderController.js"></script>
-  <script defer src="src/main.js"></script>
+  <!-- Clean Architecture Production Application Bundle -->
+  <script defer src="src/app.min.js?v=1.0.0-1794661832581-f3bba002-dff740"></script>
 </body>
 </html>

@@ -110,6 +110,18 @@
     menuController.init();
     modalController.init();
 
+    // 7. Instantiate Automatic Version Update Service
+    const versionUpdateService = Domain.VersionUpdateService
+      ? new Domain.VersionUpdateService({
+          orderController,
+          modalController
+        })
+      : null;
+
+    if (versionUpdateService) {
+      versionUpdateService.init();
+    }
+
     // Expose active instances on root.RioMenu.app for programmatic inspection/testing
     root.RioMenu.app = {
       menuRepository,
@@ -118,7 +130,8 @@
       whatsAppOrderService,
       orderController,
       menuController,
-      modalController
+      modalController,
+      versionUpdateService
     };
   }
 
